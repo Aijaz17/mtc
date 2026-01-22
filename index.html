@@ -1,0 +1,465 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MTC School - The Meritorious and Talented Candidate School</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    .gradient-bg {
+      background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    }
+    .card-hover {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+    .animate-float {
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+  </style>
+</head>
+<body class="bg-gray-50 font-sans">
+  <!-- Header -->
+  <header class="gradient-bg text-white sticky top-0 z-50 shadow-lg">
+    <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+      <div class="flex items-center space-x-4 mb-4 md:mb-0">
+        <div class="bg-white rounded-full p-2">
+          <i class="fas fa-graduation-cap text-blue-700 text-2xl"></i>
+        </div>
+        <div>
+          <h1 class="text-2xl md:text-3xl font-bold">The MTC School</h1>
+          <p class="text-sm md:text-base">The Meritorious and Talented Candidate School</p>
+        </div>
+      </div>
+      <nav class="flex flex-wrap justify-center space-x-4 md:space-x-6 text-sm md:text-base">
+        <a href="#home" class="hover:text-blue-200 py-1">Home</a>
+        <a href="#about" class="hover:text-blue-200 py-1">About</a>
+        <a href="#results" class="hover:text-blue-200 py-1">Results</a>
+        <a href="#query" class="hover:text-blue-200 py-1">Query</a>
+        <a href="#admissions" class="hover:text-blue-200 py-1">Admissions</a>
+        <a href="#contact" class="hover:text-blue-200 py-1">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="bg-cover bg-center h-96 flex items-center justify-center relative" style="background-image:url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80')">
+    <div class="absolute inset-0 bg-black opacity-40"></div>
+    <div class="relative text-center text-white px-4">
+      <h2 class="text-3xl md:text-5xl font-bold mb-4">Welcome to The MTC School</h2>
+      <p class="text-lg md:text-xl mb-6">Defining the Bright Future</p>
+      <a href="#admissions" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold inline-block">Enroll Now</a>
+    </div>
+  </section>
+
+  <!-- Quick Stats -->
+  <section class="bg-white py-8 shadow-sm">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div>
+          <div class="text-3xl font-bold text-blue-700">500+</div>
+          <div class="text-gray-600">Students</div>
+        </div>
+        <div>
+          <div class="text-3xl font-bold text-blue-700">25+</div>
+          <div class="text-gray-600">Teachers</div>
+        </div>
+        <div>
+          <div class="text-3xl font-bold text-blue-700">10+</div>
+          <div class="text-gray-600">Years Experience</div>
+        </div>
+        <div>
+          <div class="text-3xl font-bold text-blue-700">95%</div>
+          <div class="text-gray-600">Success Rate</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">About Our School</h2>
+      
+      <div class="flex flex-col md:flex-row items-center gap-10 mb-16">
+        <div class="md:w-1/2">
+          <h3 class="text-2xl font-bold mb-4">Our Mission</h3>
+          <p class="text-gray-700 mb-6">To deliver quality education that shapes discipline, intelligence, and strong moral character, preparing students to excel in a competitive world.</p>
+          
+          <h3 class="text-2xl font-bold mb-4">Our Vision</h3>
+          <p class="text-gray-700">To be a leading educational institution known for nurturing talented, confident, and responsible individuals who contribute positively to society.</p>
+        </div>
+        <div class="md:w-1/2">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="School Building" class="rounded-lg shadow-lg w-full">
+        </div>
+      </div>
+
+      <!-- Director & Principal Messages -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
+        <div class="bg-blue-50 p-6 rounded-lg card-hover">
+          <div class="flex items-center mb-4">
+            <div class="bg-blue-100 p-3 rounded-full mr-4">
+              <i class="fas fa-user-tie text-blue-700 text-xl"></i>
+            </div>
+            <h3 class="text-xl font-bold">Director's Message</h3>
+          </div>
+          <p class="text-gray-700">At The MTC School, we believe that every child is capable of achieving excellence when provided with the right guidance, environment, and opportunities. Our mission is to shape disciplined, confident, and knowledgeable individuals who are ready to lead tomorrow.</p>
+        </div>
+        
+        <div class="bg-blue-50 p-6 rounded-lg card-hover">
+          <div class="flex items-center mb-4">
+            <div class="bg-blue-100 p-3 rounded-full mr-4">
+              <i class="fas fa-chalkboard-teacher text-blue-700 text-xl"></i>
+            </div>
+            <h3 class="text-xl font-bold">Principal's Message</h3>
+          </div>
+          <p class="text-gray-700">We aim to foster a learning environment where students are encouraged to think critically, act responsibly, and pursue excellence in all areas of life. Our dedicated faculty ensures that each learner receives the proper attention, guidance, and support needed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Results Announcement Section -->
+  <section id="results" class="py-16 bg-gradient-to-r from-blue-50 to-indigo-50">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Results Announcement</h2>
+      
+      <div class="bg-white rounded-lg shadow-lg p-6 max-w-4xl mx-auto mb-8">
+        <div class="flex justify-between items-center mb-6">
+          <h3 class="text-2xl font-bold text-blue-700">Annual Examination Results 2024</h3>
+          <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-semibold">New</span>
+        </div>
+        
+        <div class="overflow-x-auto">
+          <table class="min-w-full bg-white">
+            <thead>
+              <tr class="bg-blue-100">
+                <th class="py-3 px-4 text-left">Class</th>
+                <th class="py-3 px-4 text-left">Topper</th>
+                <th class="py-3 px-4 text-left">Percentage</th>
+                <th class="py-3 px-4 text-left">Result Date</th>
+                <th class="py-3 px-4 text-left">Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-b">
+                <td class="py-3 px-4">Class 10</td>
+                <td class="py-3 px-4">Ayesha Khan</td>
+                <td class="py-3 px-4">98.2%</td>
+                <td class="py-3 px-4">June 15, 2024</td>
+                <td class="py-3 px-4"><button class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded text-sm">View Details</button></td>
+              </tr>
+              <tr class="border-b">
+                <td class="py-3 px-4">Class 9</td>
+                <td class="py-3 px-4">Bilal Ahmed</td>
+                <td class="py-3 px-4">96.5%</td>
+                <td class="py-3 px-4">June 15, 2024</td>
+                <td class="py-3 px-4"><button class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded text-sm">View Details</button></td>
+              </tr>
+              <tr class="border-b">
+                <td class="py-3 px-4">Class 8</td>
+                <td class="py-3 px-4">Sara Hassan</td>
+                <td class="py-3 px-4">97.8%</td>
+                <td class="py-3 px-4">June 14, 2024</td>
+                <td class="py-3 px-4"><button class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded text-sm">View Details</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        
+        <div class="mt-6 text-center">
+          <button class="bg-blue-700 hover:bg-blue-800 text-white px-6 py-2 rounded-lg font-semibold mr-4">Download All Results</button>
+          <button class="bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-lg font-semibold">Check Online Result Portal</button>
+        </div>
+      </div>
+      
+      <div class="text-center">
+        <p class="text-gray-600 mb-4">For any result-related queries, please contact the school office or use the query form below.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Query Section -->
+  <section id="query" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Parent & Student Query</h2>
+      
+      <div class="max-w-4xl mx-auto bg-blue-50 rounded-lg shadow-lg overflow-hidden">
+        <div class="md:flex">
+          <div class="md:w-1/2 bg-blue-700 text-white p-8">
+            <h3 class="text-2xl font-bold mb-4">Get In Touch</h3>
+            <p class="mb-6">We're here to answer any questions you may have about admissions, academics, or school activities.</p>
+            
+            <div class="space-y-4">
+              <div class="flex items-start">
+                <i class="fas fa-phone-alt mt-1 mr-3"></i>
+                <div>
+                  <p class="font-semibold">Phone</p>
+                  <p>0336-3012806</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <i class="fas fa-envelope mt-1 mr-3"></i>
+                <div>
+                  <p class="font-semibold">Email</p>
+                  <p>mahaveer.tuitioncentre@gmail.com</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <i class="fas fa-map-marker-alt mt-1 mr-3"></i>
+                <div>
+                  <p class="font-semibold">Address</p>
+                  <p>Near Makkah Masjid, Satellite Town, Mirpurkhas</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <i class="fas fa-clock mt-1 mr-3"></i>
+                <div>
+                  <p class="font-semibold">School Hours</p>
+                  <p>8:00 AM to 8:00 PM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="md:w-1/2 p-8">
+            <form id="queryForm">
+              <div class="mb-4">
+                <label class="block text-gray-700 text-sm font-bold mb-2" for="name">Full Name</label>
+                <input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="name" type="text" placeholder="Your Name" required>
+              </div>
+              
+              <div class="mb-4">
+                <label class="block text-gray-700 text-sm font-bold mb-2" for="email">Email</label>
+                <input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="email" type="email" placeholder="Your Email" required>
+              </div>
+              
+              <div class="mb-4">
+                <label class="block text-gray-700 text-sm font-bold mb-2" for="phone">Phone Number</label>
+                <input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="phone" type="tel" placeholder="Your Phone Number" required>
+              </div>
+              
+              <div class="mb-4">
+                <label class="block text-gray-700 text-sm font-bold mb-2" for="queryType">Query Type</label>
+                <select class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="queryType" required>
+                  <option value="">Select Query Type</option>
+                  <option value="admission">Admission Related</option>
+                  <option value="academic">Academic Query</option>
+                  <option value="result">Result Related</option>
+                  <option value="fee">Fee Structure</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              
+              <div class="mb-6">
+                <label class="block text-gray-700 text-sm font-bold mb-2" for="message">Message</label>
+                <textarea class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="message" rows="4" placeholder="Your Query" required></textarea>
+              </div>
+              
+              <div class="flex items-center justify-between">
+                <button class="bg-blue-700 hover:bg-blue-800 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline w-full" type="submit">
+                  Submit Query
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admissions Section -->
+  <section id="admissions" class="py-16 bg-gradient-to-r from-blue-50 to-indigo-50">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Admissions</h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+        <div class="bg-white p-6 rounded-lg shadow-lg card-hover text-center">
+          <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-file-alt text-blue-700 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Admission Process</h3>
+          <p class="text-gray-600">Simple 3-step process: Application, Assessment, and Enrollment.</p>
+        </div>
+        
+        <div class="bg-white p-6 rounded-lg shadow-lg card-hover text-center">
+          <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-book-open text-blue-700 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Academics</h3>
+          <p class="text-gray-600">Well-structured curriculum with focus on conceptual learning.</p>
+        </div>
+        
+        <div class="bg-white p-6 rounded-lg shadow-lg card-hover text-center">
+          <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-school text-blue-700 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Facilities</h3>
+          <p class="text-gray-600">Modern classrooms, computer labs, playgrounds, and more.</p>
+        </div>
+      </div>
+      
+      <div class="bg-white rounded-lg shadow-lg p-8 max-w-3xl mx-auto">
+        <h3 class="text-2xl font-bold text-center mb-6">Admission Form</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-gray-700 text-sm font-bold mb-2" for="studentName">Student Name</label>
+            <input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="studentName" type="text" placeholder="Student Name">
+          </div>
+          
+          <div>
+            <label class="block text-gray-700 text-sm font-bold mb-2" for="grade">Grade Applying For</label>
+            <select class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="grade">
+              <option value="">Select Grade</option>
+              <option value="1">Grade 1</option>
+              <option value="2">Grade 2</option>
+              <option value="3">Grade 3</option>
+              <option value="4">Grade 4</option>
+              <option value="5">Grade 5</option>
+              <option value="6">Grade 6</option>
+              <option value="7">Grade 7</option>
+              <option value="8">Grade 8</option>
+              <option value="9">Grade 9</option>
+              <option value="10">Grade 10</option>
+            </select>
+          </div>
+          
+          <div>
+            <label class="block text-gray-700 text-sm font-bold mb-2" for="parentName">Parent/Guardian Name</label>
+            <input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="parentName" type="text" placeholder="Parent Name">
+          </div>
+          
+          <div>
+            <label class="block text-gray-700 text-sm font-bold mb-2" for="parentPhone">Parent Phone</label>
+            <input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="parentPhone" type="tel" placeholder="Parent Phone">
+          </div>
+          
+          <div class="md:col-span-2">
+            <label class="block text-gray-700 text-sm font-bold mb-2" for="previousSchool">Previous School (if any)</label>
+            <input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="previousSchool" type="text" placeholder="Previous School Name">
+          </div>
+        </div>
+        
+        <div class="mt-8 text-center">
+          <button class="bg-blue-700 hover:bg-blue-800 text-white px-8 py-3 rounded-lg font-semibold text-lg">Submit Application</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Contact Us</h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-6xl mx-auto">
+        <div>
+          <h3 class="text-2xl font-bold mb-6">Our Location</h3>
+          <div class="bg-gray-200 h-64 rounded-lg flex items-center justify-center mb-6">
+            <p class="text-gray-600">Google Map would be embedded here</p>
+          </div>
+          <div class="space-y-4">
+            <div class="flex items-start">
+              <i class="fas fa-map-marker-alt text-blue-700 mt-1 mr-3"></i>
+              <div>
+                <p class="font-semibold">Address</p>
+                <p class="text-gray-600">Near Makkah Masjid, Satellite Town, Mirpurkhas</p>
+              </div>
+            </div>
+            <div class="flex items-start">
+              <i class="fas fa-phone-alt text-blue-700 mt-1 mr-3"></i>
+              <div>
+                <p class="font-semibold">Phone</p>
+                <p class="text-gray-600">0336-3012806</p>
+              </div>
+            </div>
+            <div class="flex items-start">
+              <i class="fas fa-envelope text-blue-700 mt-1 mr-3"></i>
+              <div>
+                <p class="font-semibold">Email</p>
+                <p class="text-gray-600">mahaveer.tuitioncentre@gmail.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div>
+          <h3 class="text-2xl font-bold mb-6">School Hours</h3>
+          <div class="bg-blue-50 p-6 rounded-lg mb-6">
+            <div class="text-center">
+              <i class="fas fa-clock text-4xl text-blue-700 mb-4"></i>
+              <p class="text-xl font-semibold">8:00 AM to 8:00 PM</p>
+              <p class="text-gray-600 mt-2">Monday to Saturday</p>
+            </div>
+          </div>
+          
+          <h3 class="text-2xl font-bold mb-4">Follow Us</h3>
+          <div class="flex space-x-4">
+            <a href="https://www.facebook.com/share/172SEvSrix/" class="bg-blue-700 hover:bg-blue-800 text-white p-3 rounded-full" target="_blank">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="bg-blue-400 hover:bg-blue-500 text-white p-3 rounded-full">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="#" class="bg-pink-600 hover:bg-pink-700 text-white p-3 rounded-full">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/923363012806" class="bg-green-500 hover:bg-green-600 text-white p-3 rounded-full" target="_blank">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="gradient-bg text-white py-8">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-4 md:mb-0">
+          <h3 class="text-xl font-bold mb-2">The MTC School</h3>
+          <p>The Meritorious and Talented Candidate School</p>
+        </div>
+        <div class="text-center md:text-right">
+          <p>&copy; 2024 The MTC School. All Rights Reserved.</p>
+          <p class="text-blue-200 mt-2">Designed with ❤️ for quality education</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/923363012806" target="_blank" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-xl hover:bg-green-600 animate-float">
+    <i class="fab fa-whatsapp text-2xl"></i>
+  </a>
+
+  <script>
+    // Simple form submission handler
+    document.getElementById('queryForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for your query! We will get back to you soon.');
+      this.reset();
+    });
+    
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
